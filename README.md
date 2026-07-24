@@ -105,3 +105,5 @@ password-strength-checker/
 ## Author
 
 Aman
+
+**Intern ID:** CITS7652
